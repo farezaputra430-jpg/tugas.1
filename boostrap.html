@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Martabak Ceria</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* Warna utama tema orange */
+        :root {
+            --oranye-utama: #FF8C00; /* Dark orange */
+            --oranye-muda: #FFA500; /* Orange standar */
+            --oranye-terang: #FFDAB9; /* Peach puff */
+            --biru-tua: #000080; /* Navy blue untuk kontras */
+            --putih: #FFFFFF;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: var(--oranye-utama);
+        }
+
+        /* Banner */
+        .banner {
+            height: 90vh;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                        url('martabak-manis.jpg');
+            background-size: cover;
+            background-position: center;
+            color: var(--putih);
+        }
+
+        /* Section Umum */
+        section {
+            padding: 3rem 0;
+        }
+
+        .section-title {
+            color: var(--oranye-utama);
+            font-weight: bold;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Menu Section */
+        .menu-card {
+            background-color: var(--oranye-terang);
+            border: none;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Info Kontak Section */
+        .info-kontak {
+            background-color: var(--oranye-utama);
+            color: var(--putih);
+        }
+
+        .info-kontak .section-title {
+            color: var(--putih);
+        }
+
+        /* Tombol */
+        .btn-orange {
+            background-color: var(--oranye-muda);
+            color: var(--putih);
+            font-weight: bold;
+            border: none;
+        }
+
+        .btn-orange:hover {
+            background-color: var(--oranye-utama);
+            color: var(--putih);
+        }
+        .ceria {
+          color: yellow;
+          font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Martabak <span class="ceria">Ceria</a>
+            
+            <!-- Menu Martabak -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <!-- Link Menu -->
+            <div class="collapse navbar-collapse" id="menuNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#beranda">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#menu">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#Cita Rasa">Cita Rasa</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Banner -->
+    <section class="banner d-flex flex-column justify-content-center align-items-center text-center px-3" id="beranda">
+        <h1 class="display-3 fw-bold mb-3">Martabak Enak, Harga Pas Di Kantong</h1>
+        <p class="lead mb-4">Manis & Telur - Bikin Hari Kamu Lebih Ceria!</p>
+        <a href="#menu" class="btn btn-orange btn-lg">
+            Lihat Menu
+        </a>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu">
+        <div class="container">
+            <h2 class="section-title text-center">Menu Kami</h2>
+            <div class="row g-3">
+                <div class="col-12 col-md-6">
+                    <div class="card menu-card h-100">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Martabak Manis</h5>
+                            <p class="card-text">Varian: Coklat, Keju, Kacang Hijau</p>
+                            <p class="card-text fw-bold">Harga mulai dari Rp 12.000</p>
+                            <button class="btn btn-orange">Pesan Sekarang</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6">
+                    <div class="card menu-card h-100">
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Martabak Telur</h5>
+                            <p class="card-text">Varian: Biasa, Spesial, Keju</p>
+                            <p class="card-text fw-bold">Harga mulai dari Rp 18.000</p>
+                            <button class="btn btn-orange">Pesan Sekarang</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Kontak Section -->
+    <section class="info-kontak" id="kontak">
+        <div class="container text-center">
+            <h2 class="section-title">Cita Rasa Martabak Ceria</h2>
+            <p class="lead mb-2">✨ Martabak Manis
+ 
+Cita rasa utamanya manis lembut, dengan tekstur adonan yang empuk dan sedikit kenyal. Lapisan mentega yang melumuri permukaan memberikan sentuhan gurih yang seimbang, sementara toppingnya menambah variasi rasa.</p>
+             <p class="lead mb-2">🍳 Martabak Telur
+ 
+Cita rasanya dominan gurih dan sedikit pedas, dengan tekstur luar yang renyah dan dalam yang lembut.</p>
+
+
+        </div>
+    </section>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
